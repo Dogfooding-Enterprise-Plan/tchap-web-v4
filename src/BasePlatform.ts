@@ -216,6 +216,9 @@ export default abstract class BasePlatform {
         const notification = new window.Notification(title, notifBody);
 
         notification.onclick = () => {
+            console.log("displayNotification onclick base");
+
+
             const payload: ViewRoomPayload = {
                 action: Action.ViewRoom,
                 room_id: room.roomId,

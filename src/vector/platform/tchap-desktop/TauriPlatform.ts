@@ -265,7 +265,10 @@ export default class TauriPlatform extends BasePlatform {
 
         const handler = notification.onclick as () => void;
         notification.onclick = (): void => {
+            console.log("tauri platformnotification.onclick");
+            getCurrentWindow().unminimize();
             getCurrentWindow().show();
+            getCurrentWindow().setFocus();
             handler?.();
         };
         return notification;
