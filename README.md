@@ -73,6 +73,12 @@ The reference to `@vector-im/compound-web` are still present, but it is only an 
 - For every modification, we need to copy the existing test (if there is one) of the component, move it to tchap folder and modify it accordingly.
 - This project is tested with BrowserStack.
 
+### playwright
+
+on Mac, using Docker Desktop, you should do this :https://stackoverflow.com/questions/67642620/docker-credential-desktop-not-installed-or-not-available-in-path
+
+else you get this kind of error : `Error getting credentials docker-provider`
+
 ## Copyright & License
 
 Copyright (c) 2014-2017 OpenMarket Ltd
